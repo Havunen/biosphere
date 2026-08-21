@@ -262,7 +262,7 @@ impl RandomForest {
 
         for (tree, oob_samples, oob_predictions_) in result {
             self.trees.push(tree);
-            for (idx, prediction) in oob_samples.into_iter().zip(oob_predictions_.into_iter()) {
+            for (idx, prediction) in oob_samples.into_iter().zip(oob_predictions_) {
                 oob_predictions[idx] += prediction;
                 oob_n_estimators[idx] += 1;
             }

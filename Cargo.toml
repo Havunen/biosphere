@@ -6,7 +6,7 @@ repository = "https://github.com/mlondschien/biosphere/"
 readme = "README.md"
 license = "BSD-3-Clause"
 version = "0.4.2"
-edition = "2021"
+edition = "2024"
 exclude = ["/.github", "/changeforest-py", ".pre-commit-config.yaml", ".gitignore"]
 keywords = ["machine-learning", "random-forest", "decision-tree", "ensemble", "tree"]
 
@@ -14,9 +14,9 @@ keywords = ["machine-learning", "random-forest", "decision-tree", "ensemble", "t
 name = "biosphere"
 
 [dependencies]
-ndarray = "0.17.1"
-rand = "0.9"
-rayon = "1.11"
+ndarray = "0.17.2"
+rand = "^0.9"
+rayon = "1.12"
 serde = { version = "1", features = ["derive"], optional = true }
 
 [features]
